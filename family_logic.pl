@@ -1,11 +1,11 @@
-% ============================================================
+
 %  PROLOG FAMILY TREE – Task Three (c)
 %  A complete family spanning 4 generations:
 %  Grandparents → Parents → Children → Grandchildren
 %  Includes cousins, uncles, and aunts.
-% ============================================================
 
-% ── Base Facts: parent(Parent, Child) ───────────────────────
+
+% ── Base Facts: parent(Parent, Child)
 
 % Generation 1 → 2  (Grandparents → Parents/Aunts/Uncles)
 parent(george,  david).
@@ -40,7 +40,7 @@ parent(carol,   liam).
 parent(carol,   sophia).
 parent(daniel,  mia).
 
-% ── Gender Facts ────────────────────────────────────────────
+% ── Gender Facts 
 male(george).  male(henry).
 male(david).   male(james).   male(mark).
 male(bob).     male(daniel).
@@ -51,7 +51,7 @@ female(linda). female(susan).
 female(alice). female(carol).
 female(emma).  female(olivia). female(sophia). female(mia).
 
-% ── Derived Rules ───────────────────────────────────────────
+% ── Derived Rules 
 
 father(F, C) :- parent(F, C), male(F).
 mother(M, C) :- parent(M, C), female(M).
